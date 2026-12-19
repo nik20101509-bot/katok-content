@@ -1,1 +1,13 @@
-{"events":[],"promos":[],"news":[],"reviews":[],"rules":[],"photos":[]}
+{
+ "events": [],
+ "promos": [],
+ "news": [],
+ "reviews": [],
+ "rules": [],
+ "photos": [
+  {
+   "src": "https://raw.githubusercontent.com/nik20101509-bot/katok-content/main/photos/1797714609310-AQADCidrG47MOUl8.jpg",
+   "cap": ""
+  }
+ ]
+}
